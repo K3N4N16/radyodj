@@ -1,0 +1,8 @@
+{
+  "name": "Okeysin Radyo DJ",
+  "description": "Otomatik radyo DJ botu, sesli anons motoru, canlı sohbet istek kuyruğu ve Python bot yapılandırma stüdyosu.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
